@@ -1,0 +1,16 @@
+{
+    "name": "Генератор паролей",
+    "short_name": "PassGen",
+    "description": "Безопасный генератор случайных паролей с push-уведомлениями",
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#2c3e50",
+    "background_color": "#ffffff",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/1295/1295200.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
